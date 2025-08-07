@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <hello>
-    <message>Hello from MAIN branch!</message>
-    <author>Main Branch Developer</author>
+    <message>Hello from MERGED branches!</message>
+    <author>Combined: Main Branch Developer & GitWork Developer</author>
     <version>1.0</version>
     <priority>HIGH</priority>
+    <timestamp>2025-01-07</timestamp>
+    <merge_note>Resolved conflict by combining both versions</merge_note>
 </hello>
