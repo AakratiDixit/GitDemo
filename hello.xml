@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hello>
+    <message>Hello from MAIN branch!</message>
+    <author>Main Branch Developer</author>
+    <version>1.0</version>
+    <priority>HIGH</priority>
+</hello>
