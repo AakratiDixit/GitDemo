@@ -13,7 +13,7 @@
 $ git --version
 git version 2.39.5 (Apple Git-154)
 ```
-✅ **Result**: Git client is installed properly and shows version information.
+✅ **Result**: Git client is installed properly and shows version information.e
 
 ### 1.2 Configure User Level Configuration
 ```bash
