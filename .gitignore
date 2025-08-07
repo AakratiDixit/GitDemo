@@ -3,3 +3,6 @@
 
 # Ignore logs folder
 logs/
+
+# Backup files created during merge conflicts
+*.orig
